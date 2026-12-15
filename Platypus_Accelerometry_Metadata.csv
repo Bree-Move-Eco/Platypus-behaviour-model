@@ -1,0 +1,29 @@
+Section,Field,Description
+1. Study Overview,Project title,Platypus movement ecology and behaviour classification using accelerometry
+1. Study Overview,Species,Ornithorhynchus anatinus
+1. Study Overview,Study location,Healesville Victoria Australia
+1. Study Overview,Study type,Captive validation (Healesville Sanctuary) and field deployment
+1. Study Overview,Objectives,Classify behaviours; identify predictors; validate models
+2. Device Information,Device type,Accelerometer bio-logger
+2. Device Information,Axes recorded,"Tri-axial (X, Y, Z)"
+2. Device Information,Sampling frequency,50 Hz
+2. Device Information,Derived metrics,"ODBA, vector magnitude, spectral features"
+2. Device Information,Tag mass,14 g
+2. Device Information,Attachment method,"Glue-on (rump, shaved patch)"
+3. Experimental Design,Subjects,Captive platypus (e.g. n = 4)
+3. Experimental Design,Validation method,Video-synchronised observations
+3. Experimental Design,Behaviour classes,"Diving, Foraging, Resting, Surface resting, Grooming. "
+4. Data Structure,File format,CSV
+4. Data Structure,Row definition,Each row represents a time window in 50Hz. For summary stats each window is the mean of all sample points with that window. 
+4. Data Structure,R Code,R File
+5. Variable Dictionary,Content,See Table 1 and 2 for full variable definitions
+6. Data Processing Workflow,Windowing,Acceleration split into variable and fixed windows for each behaviour and individual
+6. Data Processing Workflow,Feature extraction,Time and frequency domain features
+6. Data Processing Workflow,Validation,70/30 split and LOSO cross-validation
+7. Quality Control,Filtering,Remove missing values and sensor errors
+7. Quality Control,Alignment,Synchronise accelerometer and video timestamps
+7. Quality Control,Outliers,Assessed using multivariate methods (e.g. PCoA)
+8. Ethical Considerations,Attachment,Glue-on tags allowing natural detachment
+8. Ethical Considerations,Weight constraint,<5% body mass
+8. Ethical Considerations,Handling,Minimised handling time
+8. Ethical Considerations,Monitoring,Post-deployment behavioural monitoring
